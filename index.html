@@ -20,7 +20,7 @@ HTML
             --whatsapp: #25D366;
         }
 
-        * { box-sizing: border-box; }
+        *, *::before, *::after { box-sizing: border-box; }
         html { scroll-behavior: smooth; }
         
         body { 
@@ -313,7 +313,13 @@ HTML
 
     <nav class="navbar">
         <div class="logo-container">
-            <img src="icon.jpg" alt="EL GAS Logo" class="logo-nav" onclick="location.href='index.html';">
+            <img
+                src="icon.png"
+                alt="EL GAS Logo"
+                class="logo-nav"
+                onclick="location.href='index.html';"
+                onerror="this.onerror=null;this.src='icon_el_gas.png';"
+            >
         </div>
         <div class="menu">
             <a href="index.html">Inicio</a>
